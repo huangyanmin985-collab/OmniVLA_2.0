@@ -1,0 +1,56 @@
+
+***Open canera adr:0x31***
+sudo ./config-forOrin 2 0 6 0 0 1
+
+***Open canera adr:0x32***
+sudo ./config-forOrin 2 0 0 6 0 1
+
+***Open canera adr:0x33***
+sudo ./config-forOrin 2 0 0 0 6 1
+
+
+
+
+gst-launch-1.0 -v v4l2src device="/dev/video0" ! video/x-raw,framerate=30/1,width=1920,height=1300,format=UYVY ! xvimagesink
+
+
+gst-launch-1.0 -v v4l2src device="/dev/video1" ! video/x-raw,framerate=30/1,width=1920,height=1300,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video3" ! video/x-raw,framerate=30/1,width=1920,height=1300,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video4" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video6" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video7" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink
+
+
+
+
+**************************************************
+*****************SG3S-ISX031C-GMSL2F**************
+**************************************************
+
+sudo ./config-forOrin 2 0 2 0 0 1
+
+gst-launch-1.0 -v v4l2src device="/dev/video0" ! video/x-raw,framerate=30/1,width=1920,height=1536,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video1" ! video/x-raw,framerate=30/1,width=1920,height=1536,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video2" ! video/x-raw,framerate=30/1,width=1920,height=1536,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video3" ! video/x-raw,framerate=30/1,width=1920,height=1536,format=UYVY ! xvimagesink
+
+
+
+**************************************************
+****************SG8S-AR0820C-5300-G2A*************
+**************************************************
+
+sudo ./config-forOrin 2 0 1 0 0 1
+
+gst-launch-1.0 -v v4l2src device="/dev/video0" ! video/x-raw,framerate=30/1,width=3840,height=2160,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video1" ! video/x-raw,framerate=30/1,width=3840,height=2160,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video2" ! video/x-raw,framerate=30/1,width=3840,height=2160,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video3" ! video/x-raw,framerate=30/1,width=3840,height=2160,format=UYVY ! xvimagesink
+
+
+*************************************************
+***************SG2-AR0233C-5200-Gmsl2************
+*************************************************
+
+sudo ./config-forOrin 2 0 1 0 0 1
+sudo ./config-forOrin 2 0 0 1 0 1
+sudo ./config-forOrin 2 0 0 0 1 1
+
+gst-launch-1.0 -v v4l2src device="/dev/video0" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video1" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video2" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video3" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink
+
+
+gst-launch-1.0 -v v4l2src device="/dev/video4" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video5" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video6" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video7" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink
+
+
+gst-launch-1.0 -v v4l2src device="/dev/video8" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video9" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video10" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video11" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink
+

@@ -1,0 +1,8 @@
+prefix=/home/nvidia/driver/catkin_ws/devel
+
+Name: hipnuc_lib_package
+Description: Description of hipnuc_lib_package
+Version: 0.0.0
+Cflags: -I/home/nvidia/driver/catkin_ws/src/hipnuc_lib_package/include
+Libs: -L${prefix}/lib -lhipnuc_lib
+Requires: roscpp std_msgs

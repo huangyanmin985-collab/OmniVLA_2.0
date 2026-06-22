@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+.env
+
+# 系统
+*.DS_Store
+*.log
+
+# ── AI 模型权重（体积过大，不上传 GitHub，从 HuggingFace 下载）──
+OmniVLA/omnivla-original/
+OmniVLA/omnivla-original-balance/
+OmniVLA/omnivla-finetuned-cast/
+OmniVLA/omnivla-edge/
+OmniVLA/MBRA/
+
+# MBRA 项目（单独仓库）
+Learning-to-Drive-Anywhere-with-MBRA/
+
+# 训练数据（本地保存，不上传）
+data/
+*.pkl
+*.pth
+*.bin
+*.safetensors
+
+# 缓存
+.cache/
+*.trt
+*.onnx
+
+# 临时备份的内层 git 仓库（操作完后产生的临时目录）
+OmniVLA/.git_bak/
+**/.git_bak/

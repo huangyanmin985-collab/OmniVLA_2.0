@@ -1,0 +1,19 @@
+##############################
+#####没有0x09,所以取消不用该接口###
+##############################
+
+##############################
+
+***Open canera adr:0x10  video0-3***
+sudo ./config-forOrin 2 0 1 0 0 1
+
+***Open canera adr:0x11  video4-7***
+sudo ./config-forOrin 2 0 0 1 0 1
+
+***Open canera adr:0x12 video8-11***
+sudo ./config-forOrin 2 0 0 0 1 1
+
+
+
+##打开相机命令(例如：打开video0)##
+gst-launch-1.0 -v v4l2src device="/dev/video0" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink 

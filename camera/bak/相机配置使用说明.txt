@@ -1,0 +1,10 @@
+使用说明
+(下述操作位于AGX Orin设备，只适用于AR0233相机)
+
+第一部分   相机驱动(overlay)
+	1、解压 "相机部分.tar"
+	2、进入overlay目录，执行 sudo ./install.sh
+
+第二部分  相机配置(config)
+	1、进入config目录
+	2、参考camera.txt文档，执行相机配置。

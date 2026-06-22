@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<launch>
+  <node pkg="hipnuc_imu_can" type="imu_node_can" name="canImuPublisher" output="screen">
+    <rosparam command="load" file="$(find hipnuc_imu_can)/config/hipnuc_config.yaml" />
+  </node>
+
+  <node pkg="hipnuc_imu_can" type="sub_spec" name="can_imu_subscriber" output="screen">
+    <rosparam command="load" file="$(find hipnuc_imu_can)/config/hipnuc_config.yaml" />
+  </node>
+</launch>

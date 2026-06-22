@@ -1,0 +1,2 @@
+hipnuc_imu_can:hipnuc_lib_package:rslidar_sdk
+-DCATKIN_DEVEL_PREFIX=/home/nvidia/driver/catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/home/nvidia/driver/catkin_ws/install -G Unix Makefiles

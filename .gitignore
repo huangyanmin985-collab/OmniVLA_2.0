@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+*.DS_Store
+driver_hym/collected_data/train
+*.zip
+*.pkl
+driver_hym/collected_data/

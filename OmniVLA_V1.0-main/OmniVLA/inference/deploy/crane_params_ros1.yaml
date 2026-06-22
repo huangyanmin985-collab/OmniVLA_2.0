@@ -1,0 +1,24 @@
+# CraneVLA ROS1 节点参数（Noetic / Melodic）
+# 加载：rosparam load crane_params_ros1.yaml
+
+/cranevla_node:
+  deploy_dir: "/opt/cranevla/deploy"
+  control_frequency: 10.0
+  max_bridge_speed: 0.5
+  max_trolley_speed: 0.3
+  max_hoist_speed: 0.2
+  bridge_range: 50.0
+  trolley_range: 20.0
+  hoist_range: 10.0
+  xy_tolerance: 0.10
+  z_tolerance: 0.05
+  queue_size: 1
+
+/crane_data_collector:
+  save_dir: "/data/crane_dataset/train"
+  rate: 10.0
+  modality_id: 1
+  max_bridge_speed: 0.5
+  max_trolley_speed: 0.3
+  max_hoist_speed: 0.2
+  cmd_is_normalized: false

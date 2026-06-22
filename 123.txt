@@ -1,0 +1,23 @@
+
+
+roslaunch hipnuc_imu_can imu_spec_msg.launch
+
+
+roslaunch rslidar_sdk start.launch
+
+
+*************************************************
+***************SG2-AR0233C-5200-Gmsl2************
+*************************************************
+
+sudo /home/nvidia/driver/camera/config-forOrin 2 0 1 0 0 1
+sudo /home/nvidia/driver/camera/config-forOrin 2 0 0 1 0 1
+sudo /home/nvidia/driver/camera/config-forOrin 2 0 0 0 1 1
+
+gst-launch-1.0 -v v4l2src device="/dev/video0" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video1" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video2" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video3" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink
+
+
+gst-launch-1.0 -v v4l2src device="/dev/video4" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video5" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video6" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video7" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink
+
+
+gst-launch-1.0 -v v4l2src device="/dev/video8" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video9" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video10" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink & gst-launch-1.0 -v v4l2src device="/dev/video11" ! video/x-raw,framerate=30/1,width=1920,height=1080,format=UYVY ! xvimagesink
